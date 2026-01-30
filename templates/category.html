@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Категория</title>
+    <link href="{{ url_for('static', filename='bootstrap.min.css') }}" rel="stylesheet">
+    <style>
+        body {
+            padding: 40px;
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+        h2 {
+            margin-top: 40px;
+            margin-bottom: 25px;
+            font-size: 2rem;
+        }
+        h3 {
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        hr {
+            margin: 30px 0;
+            border: none;
+            border-top: 2px solid #ddd;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            border: 1px solid #ddd;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 20px;
+            text-align: left;
+            vertical-align: top;
+            width: 33.33%;
+        }
+        th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #333;
+        }
+        .price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #28a745;
+            margin: 15px 0;
+        }
+        .description {
+            line-height: 1.6;
+            color: #666;
+            margin: 15px 0;
+        }
+        .buy-btn {
+            background-color: transparent;
+            border: 2px solid #333;
+            padding: 8px 25px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .buy-btn:hover {
+            background-color: #333;
+            color: white;
+        }
+        .menu-list {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0 0 30px 0;
+        }
+        .menu-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            color: #555;
+            font-size: 1.1rem;
+        }
+        .menu-list li:last-child {
+            border-bottom: none;
+        }
+        .profile-section {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        .profile-section h3 {
+            margin-top: 0;
+        }
+        .profile-list {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+        .profile-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .profile-list li:last-child {
+            border-bottom: none;
+        }
+        .user-tag {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #f8f9fa;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-top: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+<h1>Меню</h1>
+
+<ul class="menu-list">
+    <li>Главная</li>
+    <li>Категории</li>
+    <li>Заказы</li>
+    <li>Контакты</li>
+</ul>
+
+<h2>Таблица</h2>
+
+<table>
+    <tr>
+        <th>Товар 1</th>
+        <th>Товар 1</th>
+        <th>Товар 1</th>
+    </tr>
+    <tr>
+        <td>
+            <div class="price">$ 100</div>
+        </td>
+        <td>
+            <div class="price">$ 100</div>
+        </td>
+        <td>
+            <div class="price">$ 100</div>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <p class="description">
+                10 users included, 2 GB of storage, Email support, Help center access
+            </p>
+        </td>
+        <td>
+            <p class="description">
+                10 users included, 2 GB of storage, Email support, Help center access
+            </p>
+        </td>
+        <td>
+            <p class="description">
+                20 users included, 2 GB of storage, Email support, Help center access
+            </p>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <button class="buy-btn">Купить</button>
+        </td>
+        <td>
+            <button class="buy-btn">Купить</button>
+        </td>
+        <td>
+            <button class="buy-btn">Купить</button>
+        </td>
+    </tr>
+</table>
+
+<hr>
+
+<div class="profile-section">
+    <h3>Профиль</h3>
+    <ul class="profile-list">
+        <li>Выход</li>
+    </ul>
+</div>
+
+<hr>
+
+<div class="user-tag">Пользователь</div>
+</body>
+</html>
